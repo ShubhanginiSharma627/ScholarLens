@@ -1,0 +1,215 @@
+id,subject,topic,question,gold_answer,rag_answer,retrieved_top2_ids,recall_at_2,recall_at_5,e2e_latency_sec,in_tokens,out_tokens,thoughts_tokens,grade,judge_reason
+19888,social science,geography,Which kind of place usually has taller buildings? (Choices: A) an urban area | B) a suburban area),"A: an urban area. Explanation: Since there are more people in urban areas, the buildings are usually taller. Tall buildings can hold more people.","The correct answer is **A) an urban area**.
+
+According to the text, urban areas are cities where buildings are close together and are often tall with many floors to accommodate many people and businesses. In contrast, suburban areas are characterized by houses with yards, which are generally not as tall as the buildings found in cities.","19888,10082",True,True,1.013,551,65,0,right,The answer correctly identifies urban areas and provides accurate reasoning regarding building height and population density.
+5161,language science,word-study,"Look at the word. Does it have a closed syllable or an open syllable?
+at (Choices: A) closed | B) open)","A: closed. Explanation: The word at ends with a consonant and has a short vowel sound. So, it has a closed syllable.","The correct answer is **A) closed**.
+
+The word ""at"" is a closed syllable because it has one vowel followed by a consonant. According to the rules, this structure typically results in a short vowel sound.","297,10873",False,False,1.453,372,44,0,right,The answer correctly identifies the syllable type and explains the vowel-consonant rule accurately.
+4018,natural science,units-and-measurement,What is the mass of a full box of cereal? (Choices: A) 500 kilograms | B) 500 grams),"B: 500 grams. Explanation: The better estimate for the mass of a full box of cereal is 500 grams.
+500 kilograms is too heavy.","The correct answer is **B) 500 grams**.
+
+While the provided context focuses on customary units like ounces and pounds, a full box of cereal typically has a mass of about 500 grams. Kilograms (500 kg) would be far too heavy, as that is equivalent to half a ton, which is closer to the mass of a small car.","5793,6548",False,False,1.008,425,78,0,right,The answer correctly identifies the mass and provides a logical explanation for why kilograms are inappropriate.
+97,natural science,earth-science,"Does this passage describe the weather or the climate?
+There was rain and sleet in Sioux Falls, South Dakota, last weekend. (Choices: A) weather | B) climate)","A: weather. Explanation: Read the text carefully.
+There was rain and sleet in Sioux Falls, South Dakota, last weekend.
+This passage tells you about the precipitation in Sioux Falls last weekend. It describes the atmosphere at a certain place and time. So, this passage describes the weather.","The correct answer is **A) weather**.
+
+This passage describes the weather because it refers to specific atmospheric conditions (rain and sleet) occurring at a particular place and time (Sioux Falls last weekend). According to the provided context, weather describes the state of the atmosphere at a specific moment, whereas climate refers to long-term patterns.","97,4851",True,True,0.914,327,69,0,right,The answer correctly distinguishes between weather and climate based on the provided passage.
+12362,language science,writing-strategies,"Which logical fallacy is used in the text?
+Don't try to tell me that you only watch educational programming, Marie! I know for a fact that your sister only watches reality television. (Choices: A) hasty generalization: a very broad claim based on very little evidence | B) guilt by association: a negative association intended to discredit someone or something)","B: guilt by association: a negative association intended to discredit someone or something. Explanation: The text argues that Marie must watch reality television, because her sister watches reality television. However, even though Marie's sister watches reality television, that doesn't necessarily mean that Marie does, too. This illustrates a type of logical fallacy known as guilt by association.","The correct answer is **B) guilt by association**.
+
+This fallacy is used because the speaker attempts to discredit Marie’s viewing habits by unfairly linking her to her sister’s behavior. By associating Marie with her sister's preference for reality television, the speaker implies that Marie must also watch similar content, despite the two individuals being separate people.","12362,1337",True,True,1.143,731,70,0,right,The answer correctly identifies the fallacy and explains the flawed logic of the association.
+3738,language science,punctuation,"Which correctly shows the title of a movie? (Choices: A) ""A Kiss for Cinderella"" | B) ***A Kiss for Cinderella***)","B: ***A Kiss for Cinderella***. Explanation: A movie should be in italics.
+The correct title is **A Kiss for Cinderella**.","The correct choice is **A) ""A Kiss for Cinderella""**.
+
+According to the rules, you must capitalize the first word, the last word, and all important words, while keeping articles (like ""A"") and short prepositions (like ""for"") lowercase unless they are the first or last word. Since ""A"" is the first word, it is capitalized, while ""for"" remains lowercase because it is a short preposition in the middle of the title.","1889,2407",False,False,2.967,281,95,0,wrong,"The RAG answer chooses the version with quotation marks instead of the required italics, failing the formatting constraint."
+15658,language science,pronouns,"Which of the following contains a vague pronoun reference? (Choices: A) After Dan graduates, he plans to travel around Europe with his brother. | B) Dan plans to travel around Europe with his brother after he graduates.)","B: Dan plans to travel around Europe with his brother after he graduates.. Explanation: The second answer choice contains a vague pronoun reference. The pronoun he could refer to Dan or his brother.
+Dan plans to travel around Europe with his brother after he graduates.
+The first answer choice shows a possible correction for the vague pronoun reference. The text has been rewritten so that the meaning is clear.
+After Dan graduates, he plans to travel around Europe with his brother.","The correct answer is **B) Dan plans to travel around Europe with his brother after he graduates.**
+
+This sentence contains a vague pronoun reference because the pronoun ""he"" could refer to either Dan or his brother, making the meaning unclear. In contrast, sentence A is clear because the pronoun ""he"" follows the antecedent ""Dan"" in a way that logically identifies the subject of the action.","2243,3200",False,False,41.205,560,79,0,right,The answer correctly identifies the sentence with the vague pronoun reference and explains why it is ambiguous.
+10782,language science,phonological-awareness,Which word does not rhyme? (Choices: A) goat | B) rob | C) sob),"A: goat. Explanation: The words sob and rob rhyme. They both end with the ob sound.
+The word goat does not rhyme. It ends with a different sound.","The word that does not rhyme is **A) goat**. 
+
+Rhyming words must end with the same sound. While ""rob"" and ""sob"" both end with the ""-ob"" sound, ""goat"" ends with the ""-oat"" sound, making it the odd one out.","2871,5482",False,False,1.215,223,60,0,right,The answer correctly identifies the non-rhyming word and explains the difference in ending sounds.
+2131,social science,economics,Suppose Isabella decides to take a trip to Mississippi. Which result would be a cost? (Choices: A) Isabella will save some money. Plane tickets for Isabella to get to Mississippi are less expensive than tickets to Montana. | B) Isabella will give up the chance to go to Montana. She would have enjoyed a trip to Montana more than Mississippi.),"B: Isabella will give up the chance to go to Montana. She would have enjoyed a trip to Montana more than Mississippi.. Explanation: This result is a cost. It involves giving up or spending something that Isabella wants or needs:
+Isabella will give up the chance to go to Montana. She would have enjoyed a trip to Montana more than Mississippi.","The correct answer is **B**.
+
+In economics, a cost is defined as what you give up or sacrifice when making a decision. By choosing to go to Mississippi, Isabella gives up the opportunity to visit Montana, which represents a loss of something she wanted.","2131,6702",True,True,1.913,307,52,0,right,The answer correctly identifies the economic concept of opportunity cost.
+176,natural science,physics,Which metal paper clip has less thermal energy? (Choices: A) the colder metal paper clip | B) the hotter metal paper clip),"A: the colder metal paper clip. Explanation: The two metal paper clips are made of the same material and have the same mass. So, the colder metal paper clip has less thermal energy.","The correct answer is **A) the colder metal paper clip**.
+
+Thermal energy depends on how fast the atoms in an object are moving. Since a lower temperature indicates that the atoms are moving more slowly, the colder paper clip has less thermal energy than the hotter one.","176,17841",True,True,1.132,439,54,0,right,The answer correctly identifies the relationship between temperature and thermal energy.
+6108,language science,verbs,"Which tense does the sentence use?
+Dad will roast a chicken for dinner. (Choices: A) present tense | B) future tense | C) past tense)","B: future tense. Explanation: The sentence is in future tense. You can tell because it uses will before the main verb, roast. The verb tells you about something that is going to happen.","The correct answer is **B) future tense**. 
+
+The sentence uses the future tense because it includes the word ""will,"" which indicates an action that is going to happen. According to the provided context, all future-tense verbs use the word ""will"" to describe events that have not yet occurred.","6108,3273",True,True,67.21,440,62,0,right,The answer correctly identifies the future tense and explains the use of 'will'.
+15594,language science,figurative-language,"Which figure of speech is used in this text?
+Julian's leaving his job? That's old news. He's been planning that for months. (Choices: A) euphemism | B) oxymoron)","B: oxymoron. Explanation: The text uses an oxymoron, a joining of two seemingly contradictory terms.
+Old news is a contradiction, because news is recent information.","The correct answer is **B) oxymoron**.
+
+The phrase ""old news"" is an oxymoron because it joins two contradictory terms: ""old"" (something that has existed for a long time) and ""news"" (something that is new or recent). By combining these opposites, the speaker emphasizes that the information is already widely known and no longer surprising.","15594,16228",True,True,1.024,482,75,0,right,The answer correctly identifies the oxymoron and explains the contradictory nature of the terms.
+3626,natural science,biology,Select the vertebrate. (Choices: A) rock lobster | B) earthworm | C) yellow jacket | D) gray crowned crane),"D: gray crowned crane. Explanation: A yellow jacket is an insect. Like other insects, a yellow jacket is an invertebrate. It does not have a backbone. It has an exoskeleton.
+A rock lobster is a crustacean. Like other crustaceans, a rock lobster is an invertebrate. It does not have a backbone. It has an exoskeleton.
+An earthworm is a worm. Like other worms, an earthworm is an invertebrate. It does not have a backbone. It has a soft body.
+A gray crowned crane is a bird. Like other birds, a gray crowned crane is a vertebrate. It has a backbone.","The correct answer is **D) gray crowned crane**.
+
+A vertebrate is defined by the presence of a backbone, which connects the different parts of its body. As a bird, the gray crowned crane possesses an internal skeletal structure including a backbone, whereas the rock lobster, earthworm, and yellow jacket are all invertebrates that lack bones.","1586,2792",False,False,1.034,295,67,0,right,The answer correctly identifies the vertebrate and provides accurate biological reasoning.
+1209,language science,reference-skills,"Would you find the word variety on a dictionary page with the following guide words?
+velvet - voyage (Choices: A) yes | B) no)","B: no. Explanation: Put the words in alphabetical order.
+Since variety is not between the guide words velvet - voyage, it would not be found on that page.","The correct answer is **A) yes**.
+
+To determine this, compare the words alphabetically: ""variety"" comes after ""velvet"" (because 'a' comes after 'e' in the second letter position) and before ""voyage"" (because 'a' comes before 'o' in the second letter position). Since ""variety"" falls between ""velvet"" and ""voyage"" alphabetically, it would appear on that dictionary page.","1209,14890",True,True,1.093,349,91,0,wrong,The reasoning incorrectly compares the alphabetical order of 'variety' against 'velvet' and 'voyage'.
+4613,language science,vocabulary,Which word is not like the others? (Choices: A) day | B) week | C) school | D) year),"C: school. Explanation: Day, year, and week go together. They are time words. School is not a time word, so it is not like the other words.","The correct answer is **C) school**.
+
+The words ""day,"" ""week,"" and ""year"" are all units of time used to measure duration. ""School"" is a place or an institution, which does not fit into the category of time measurements.","1734,3211",False,False,74.06,198,53,0,right,The answer correctly identifies the outlier and explains the categorical difference.
+13240,social science,civics,Which sentence states a fact? (Choices: A) Fifteen days is a long time to celebrate a holiday. | B) The Chinese New Year celebration lasts for fifteen days.),"B: The Chinese New Year celebration lasts for fifteen days.. Explanation: The first sentence states a fact.
+The Chinese New Year celebration lasts for fifteen days.
+It can be proved by looking up information about the Chinese New Year.
+The second sentence states an opinion.
+Fifteen days is a long time to celebrate a holiday.
+Long time shows what a person believes, thinks, or feels. Another person might have a different opinion about what is a long time.","The correct answer is **B) The Chinese New Year celebration lasts for fifteen days.**
+
+This sentence states a fact because it can be verified as true through research or observation. In contrast, choice A is an opinion because the phrase ""a long time"" is subjective and based on personal belief rather than objective proof.","2836,3100",False,False,1.658,355,63,0,right,The answer correctly identifies the fact and explains why the other choice is an opinion.
+13220,social science,world-history,"Complete the sentence.
+In this case, the program is a () source because it (). (Choices: A) secondary . . . was made in the 2000s by historians researching African American baseball leagues | B) primary . . . was made for fans at an African American league baseball game in the mid-1900s)","B: primary . . . was made for fans at an African American league baseball game in the mid-1900s. Explanation: Keep in mind that you are trying to learn about African American baseball leagues in the mid-1900 s.
+In this case, the program is a primary source. It is from the time period and was used by people who participated in the historical event.","The correct answer is **B) primary . . . was made for fans at an African American league baseball game in the mid-1900s**.
+
+A primary source is an original document or object created during the time period being studied. Because the program was created for fans at a game during the mid-1900s, it serves as a firsthand account from that era, whereas a source created by later historians would be considered secondary.","124,16520",False,False,1.326,405,92,0,right,The answer correctly identifies the primary source and provides accurate reasoning.
+6754,language science,reading-comprehension,"Choose the poem that uses anaphora. (Choices: A) I looked and saw a sea
+roofed over with rainbows,
+In the midst of each
+two lovers met and departed. | B) There are only myself and you in the world,
+There are only myself and you;
+'Tis clear, then, that I unto you should be kind,
+And that you unto me should be true.)","B: There are only myself and you in the world,
+There are only myself and you;
+'Tis clear, then, that I unto you should be kind,
+And that you unto me should be true.. Explanation: This poem uses anaphora. It repeats the same word or words at the beginning of multiple lines or phrases.
+And that you unto me should be true.","The correct answer is **B**.
+
+Anaphora is the repetition of words or sequences of words at the beginning of multiple phrases, sentences, or lines. Choice B uses anaphora by repeating the phrase ""There are only"" at the beginning of the first two lines.","3859,6754",True,True,1.35,1352,56,0,right,The answer correctly identifies the poem and explains the definition of anaphora.
+723,natural science,chemistry,"What do these two changes have in common?
+melting glass
+cooking an egg (Choices: A) Both are only physical changes. | B) Both are caused by heating. | C) Both are chemical changes. | D) Both are caused by cooling.)","B: Both are caused by heating.. Explanation: Step 1: Think about each change.
+Melting glass is a change of state. So, it is a physical change. The glass changes from solid to liquid. But a different type of matter is not formed.
+Cooking an egg is a chemical change. The heat causes the matter in the egg to change. Cooked egg and raw egg are different types of matter.
+Step 2: Look at each answer choice.
+Both are only physical changes.
+Melting glass is a physical change. But cooking an egg is not.
+Both are chemical changes.
+Cooking an egg is a chemical change. But melting glass is not.
+Both are caused by heating.
+Both changes are caused by heating.
+Both are caused by cooling.
+Neither change is caused by cooling.","The correct answer is **B) Both are caused by heating.**
+
+Both melting glass and cooking an egg require the application of heat to initiate the process. While melting glass is a physical change (a change of state) and cooking an egg is a chemical change, they share the common factor of being triggered by thermal energy.","13978,723",True,True,25.912,552,65,0,right,The answer correctly identifies the commonality and distinguishes between the types of changes.
+8527,language science,grammar,"Which type of sentence is this?
+As Noah sat down on the rickety old chair, it abruptly collapsed beneath him. (Choices: A) simple | B) compound-complex | C) compound | D) complex)","D: complex. Explanation: The sentence is complex. It is made up of an independent clause and a dependent clause. The dependent clause begins with the subordinating conjunction as.
+As Noah sat down on the rickety old chair, it abruptly collapsed beneath him.","The correct answer is **D) complex**.
+
+This is a complex sentence because it consists of one dependent clause (""As Noah sat down on the rickety old chair"") and one independent clause (""it abruptly collapsed beneath him""). The dependent clause begins with the subordinating conjunction ""As,"" which indicates that it cannot stand alone as a complete thought.","8527,15449",True,True,1.274,939,69,0,right,The answer correctly identifies the sentence type and explains the clause structure.
+12599,language science,capitalization,"Which closing is correct for a letter? (Choices: A) Best Wishes,
+Carson | B) Best wishes,
+Carson)","B: Best wishes,
+Carson. Explanation: The first closing is correct:
+Its first word is capitalized, and it ends with a comma.","The correct answer is **A) Best Wishes,**
+
+According to the provided context, you must capitalize the first word of the closing. Therefore, ""Best"" must be capitalized, making option A the correct choice.","7945,8002",False,False,1.007,298,44,0,wrong,The RAG incorrectly identifies option A as correct despite the gold answer stating B is correct due to standard capitalization rules for closings.
+18815,social science,geography,"In which place are cows, horses, and other livestock more common? (Choices: A) a rural area | B) a suburban area)","A: a rural area. Explanation: Cows, horses, and other livestock are more common in rural areas. They need a lot of open space. Rural areas have a lot of open space. There aren't many buildings or people.","The correct answer is **A) a rural area**.
+
+According to the provided text, people in rural areas often live on farms or ranches, which are the typical environments for raising livestock. Because rural areas are less crowded and have more spread-out housing, they provide the necessary space for animals like cows and horses.","18815,3809",True,True,25.731,562,65,0,right,The RAG correctly identifies the rural area and provides accurate reasoning.
+18558,language science,word-study,"Look at the word. Does it have a closed syllable or an open syllable?
+no (Choices: A) open | B) closed)","A: open. Explanation: The word no ends with a vowel and has a long vowel sound. So, it has an open syllable.","The correct answer is **A) open**.
+
+The word ""no"" is an open syllable because it ends with a single vowel and has a long vowel sound. According to the provided context, syllables that end with one vowel are classified as open.","297,7474",False,False,1.304,372,50,0,right,The RAG correctly identifies the open syllable and provides accurate reasoning.
+6523,natural science,units-and-measurement,What is the temperature of a cup of hot coffee? (Choices: A) 140°F | B) 140°C),"A: 140°F. Explanation: The better estimate for the temperature of a cup of hot coffee is 140°F.
+140°C is too hot.","The correct answer is **A) 140°F**.
+
+While the provided context does not list the specific temperature of coffee, we know that 100°C is the boiling point of water. Therefore, 140°C would be significantly hotter than boiling water, which is not suitable for a drink, whereas 140°F represents a hot but drinkable temperature.","2347,6523",True,True,1.291,350,83,0,right,The RAG correctly identifies the temperature and provides accurate reasoning.
+11167,natural science,earth-science,"Does this passage describe the weather or the climate?
+Kevin put on an extra pair of socks this morning because it was so cold. (Choices: A) climate | B) weather)","B: weather. Explanation: Read the text carefully.
+Kevin put on an extra pair of socks this morning because it was so cold.
+This passage tells you about the temperature this morning where Kevin lives. It describes the atmosphere at a certain place and time. So, this passage describes the weather.","The correct answer is **B) weather**.
+
+This passage describes the weather because it refers to the atmospheric conditions at a specific, short-term moment in time (""this morning""). Since weather is defined as what the atmosphere is like at a certain place and time, Kevin’s reaction to the cold temperature is an example of weather.","11167,11587",True,True,0.931,325,67,0,right,The RAG correctly identifies the weather and provides accurate reasoning.
+1247,language science,writing-strategies,"Which sentence is more formal? (Choices: A) To save water and energy, hotels should not provide extra towels unless a guest requests them. | B) To save water and energy, hotels shouldn't provide extra towels if a guest doesn't ask for them.)","A: To save water and energy, hotels should not provide extra towels unless a guest requests them.. Explanation: The first sentence is less formal. You can tell because it uses contractions (shouldn't, doesn't).
+The second sentence does not use contractions, so it is more formal.","The correct answer is **A**.
+
+Sentence A is more formal because it avoids the use of contractions (""should not"" instead of ""shouldn't"" and ""does not"" instead of ""doesn't""). Formal writing typically uses full words to maintain a professional and objective tone.","12599,16826",False,False,0.756,324,58,0,right,The RAG correctly identifies the formal sentence and provides accurate reasoning.
+12669,language science,punctuation,"What kind of sentence is this?
+Order a vegetarian meal for me, please. (Choices: A) exclamatory | B) imperative | C) interrogative)","B: imperative. Explanation: The sentence makes a request, so it is an imperative sentence. Here, it ends with a period.","The correct answer is **B) imperative**.
+
+This sentence is imperative because it makes a request. According to the provided context, an imperative sentence is used to issue a demand or make a request, which is exactly what the speaker is doing by asking someone to order a meal for them.","12669,16849",True,True,1.077,670,58,0,right,The RAG correctly identifies the imperative sentence and provides accurate reasoning.
+8080,language science,pronouns,"Which of the following contains a vague pronoun reference? (Choices: A) After Tyler graduates, he plans to travel around Europe with his brother. | B) Tyler plans to travel around Europe with his brother after he graduates.)","B: Tyler plans to travel around Europe with his brother after he graduates.. Explanation: The first answer choice contains a vague pronoun reference. The pronoun he could refer to Tyler or his brother.
+Tyler plans to travel around Europe with his brother after he graduates.
+The second answer choice shows a possible correction for the vague pronoun reference. The text has been rewritten so that the meaning is clear.
+After Tyler graduates, he plans to travel around Europe with his brother.","The correct answer is **B) Tyler plans to travel around Europe with his brother after he graduates.**
+
+This sentence contains a vague pronoun reference because the pronoun ""he"" could refer to either Tyler or his brother, making the meaning unclear. In contrast, sentence A is clear because the pronoun ""he"" follows the antecedent ""Tyler"" in a way that logically links the action to him.","2243,3200",False,False,1.402,560,78,0,wrong,"The RAG incorrectly claims sentence A is clear while B is vague, reversing the logic of the gold answer."
+14653,language science,phonological-awareness,Which word does not rhyme? (Choices: A) skirt | B) sport | C) dirt),"B: sport. Explanation: The words skirt and dirt rhyme. They both end with the irt sound.
+The word sport does not rhyme. It ends with a different sound.","The word that does not rhyme is **B) sport**. 
+
+While ""skirt"" and ""dirt"" both end with the same ""-irt"" sound, ""sport"" ends with an ""-ort"" sound. Because they do not share the same ending sound, ""sport"" is the odd one out.","2871,5482",False,False,0.943,223,63,0,right,The RAG correctly identifies the word that does not rhyme and provides accurate reasoning.
+13468,social science,economics,Suppose Darnel decides to take a trip to Connecticut. Which result would be a cost? (Choices: A) Darnel will enjoy his trip to Connecticut more than he would have enjoyed a trip to Virginia. | B) Darnel will spend more money. Plane tickets for Darnel to get to Connecticut are more expensive than tickets to Virginia.),"B: Darnel will spend more money. Plane tickets for Darnel to get to Connecticut are more expensive than tickets to Virginia.. Explanation: This result is a cost. It involves giving up or spending something that Darnel wants or needs:
+Darnel will spend more money. Plane tickets for Darnel to get to Connecticut are more expensive than tickets to Virginia.","The correct answer is **B) Darnel will spend more money. Plane tickets for Darnel to get to Connecticut are more expensive than tickets to Virginia.**
+
+In economics, a cost is defined as what you must give up or spend to pursue a decision. Because Darnel is spending money on more expensive tickets, he is sacrificing financial resources that he could have used for other needs or wants, which fits the definition of a cost.","13468,850",True,True,61.364,307,87,0,right,The RAG correctly identifies the cost and provides accurate reasoning.
+4948,natural science,physics,Compare the motion of two geese. Which goose was moving at a higher speed? (Choices: A) a goose that moved 625miles in 10hours | B) a goose that moved 550miles in 10hours),"A: a goose that moved 625miles in 10hours. Explanation: Look at the distance each goose moved and the time it took to move that distance.
+One goose moved 625 miles in 10 hours.
+The other goose moved 550 miles in 10 hours.
+Notice that each goose spent the same amount of time moving. The goose that moved 625 miles moved a farther distance in that time. So, that goose must have moved at a higher speed.","The correct answer is **A) a goose that moved 625 miles in 10 hours**.
+
+Since both geese traveled for the same amount of time (10 hours), the goose that covered the greater distance was moving at a higher speed. Because 625 miles is farther than 550 miles, the first goose maintained a higher speed.","4948,21097",True,True,1.133,352,75,0,right,The reasoning correctly identifies that equal time allows for a direct comparison of distance to determine speed.
+17379,language science,verbs,"Which tense does the sentence use?
+The Swifts will stay at an inn on the island. (Choices: A) present tense | B) future tense | C) past tense)","B: future tense. Explanation: The sentence is in future tense. You can tell because it uses will before the main verb, stay. The verb tells you about something that is going to happen.","The correct answer is **B) future tense**. 
+
+The sentence uses the future tense because it includes the word ""will"" before the verb ""stay."" According to the provided context, all future-tense verbs use the word ""will"" to describe something that is going to happen.","17379,2898",True,True,1.144,451,58,0,right,The reasoning correctly identifies the future tense marker and explains its function.
+20987,language science,figurative-language,"What is the source of the allusion in the sentence below?
+Hunter's Falstaffian nature makes him stand out at a party. (Choices: A) Shakespeare | B) the Bible)","A: Shakespeare. Explanation: The source of the allusion Falstaffian is Shakespeare.
+Sir John Falstaff, a comical character in several of William Shakespeare's plays, is known for his cheerful sociability and sometimes off-color humor.
+The allusion Falstaffian means characterized by joviality and enjoyment of food and drink.","The correct answer is **A) Shakespeare**.
+
+The term ""Falstaffian"" refers to Sir John Falstaff, a famous character who appears in several of William Shakespeare's plays, such as *Henry IV* and *The Merry Wives of Windsor*. By using this allusion, the sentence suggests that Hunter shares the personality traits of this character, who is known for being boisterous, jovial, and larger-than-life.","20987,16755",True,True,17.913,357,90,0,right,The reasoning accurately identifies the source and meaning of the allusion.
+18158,natural science,biology,"Based on this information, what is this tomato plant's phenotype for the leaf type trait? (Choices: A) potato leaves | B) ll)","A: potato leaves. Explanation: An organism's phenotype for a trait is its observable version of that trait. The tomato plant's observable version of the leaf type trait is potato leaves. So, the plant's phenotype for the leaf type trait is potato leaves.","The correct answer is **A) potato leaves**.
+
+In the provided context, a phenotype is defined as the observable version of a trait, such as the appearance of the organism. Since ""potato leaves"" describes the observable leaf type, it represents the phenotype, whereas ""ll"" represents a genotype (the combination of alleles).","18158,14329",True,True,2.195,592,65,0,right,The reasoning correctly distinguishes between phenotype and genotype based on the provided context.
+17085,language science,reference-skills,"Would you find the word mermaid on a dictionary page with the following guide words?
+marsh - muffle (Choices: A) yes | B) no)","A: yes. Explanation: Put the words in alphabetical order.
+Since mermaid is between the guide words marsh - muffle, it would be found on that page.","**Answer: A) yes**
+
+You would find ""mermaid"" on this page because it falls alphabetically between ""marsh"" and ""muffle."" When comparing the second letters, ""e"" (in m**e**rmaid) comes after ""a"" (in m**a**rsh) and before ""u"" (in m**u**ffle). Therefore, ""mermaid"" fits within the range of words on that page.","17085,10964",True,True,1.247,382,90,0,right,The reasoning correctly applies alphabetical order to verify the word's placement.
+10785,language science,vocabulary,Which word is not like the others? (Choices: A) grass | B) cookie | C) cake | D) ice cream),"A: grass. Explanation: Cake, ice cream, and cookie go together. They are sweet things. Grass is not a sweet thing, so it is not like the other words.","The correct answer is **A) grass**.
+
+While cookies, cake, and ice cream are all types of sweet desserts or treats, grass is a plant. Therefore, grass does not belong in the group of food items.","1734,3211",False,False,0.967,199,45,0,right,The reasoning correctly identifies the outlier based on the category of food/desserts.
+695,social science,civics,Which sentence states a fact? (Choices: A) Olympic athletes are excellent role models for kids. | B) The first modern Olympic Games were held in Athens in 1896.),"B: The first modern Olympic Games were held in Athens in 1896.. Explanation: The first sentence states a fact.
+The first modern Olympic Games were held in Athens in 1896.
+It can be proved by researching the history of the Olympics.
+The second sentence states an opinion.
+Olympic athletes are excellent role models for kids.
+Excellent shows what a person believes, thinks, or feels. Another person might have a different opinion about what makes a role model excellent.","The correct answer is **B) The first modern Olympic Games were held in Athens in 1896.**
+
+This statement is a fact because it can be proven true through historical research and observation. In contrast, choice A is an opinion because ""excellent role model"" is a subjective belief that cannot be objectively proven.","2836,3100",False,False,0.919,359,65,0,right,The reasoning correctly distinguishes between an objective historical fact and a subjective opinion.
+15118,language science,reading-comprehension,"Choose the poem that uses alliteration. (Choices: A) She knows a cheap release
+From worry and from pain—
+The cowboys spur their horses
+Over the unending plain. | B) So I gazed on this unhappy thing
+With wonder and surprise,
+While sadly with his waving wing
+He wiped his weeping eyes.)","B: So I gazed on this unhappy thing
+With wonder and surprise,
+While sadly with his waving wing
+He wiped his weeping eyes.. Explanation: This poem uses alliteration. It repeats beginning consonant sounds.
+He wiped his weeping eyes.","The correct answer is **B**.
+
+This poem uses alliteration because it repeats the beginning consonant sound ""w"" in the words ""wonder,"" ""waving,"" ""wing,"" and ""weeping."" Alliteration is defined as the repetition of beginning consonant sounds in words that are close together, which is clearly demonstrated in these lines.","11702,15118",True,True,3.601,1331,67,0,right,The reasoning correctly identifies the repetition of the 'w' sound as alliteration.
+16663,natural science,chemistry,"Complete the sentence.
+Butter melting on a hot day is a (). (Choices: A) chemical change | B) physical change)","B: physical change. Explanation: Butter melting on a hot day is a change of state. So, it is a physical change. The butter changes from solid to liquid, but it is still made of the same type of matter.","The correct answer is **B) physical change**.
+
+Butter melting is a physical change because the butter changes its state from a solid to a liquid, but it remains the same type of matter. Since the substance before and after the change is still butter, it fits the definition of a physical change rather than a chemical one.","13237,16663",True,True,91.615,408,65,0,right,The reasoning correctly identifies the change of state as a physical change.
+13026,language science,grammar,"Which is a compound sentence? (Choices: A) We can pack our bags tonight, or we can wait until morning. | B) After dinner I brush my teeth very carefully.)","A: We can pack our bags tonight, or we can wait until morning.. Explanation: The first sentence is the compound sentence. It is made up of two simple sentences joined by a comma and the conjunction or.
+We can pack our bags tonight, or we can wait until morning.","The correct answer is **A) We can pack our bags tonight, or we can wait until morning.**
+
+This is a compound sentence because it consists of two simple sentences joined by a comma and the conjunction ""or."" Choice B is a simple sentence because it contains an introductory phrase and only one subject and predicate, rather than two independent clauses.","121,11368",False,False,1.878,502,69,0,right,The reasoning correctly identifies the structure of two independent clauses joined by a conjunction.
